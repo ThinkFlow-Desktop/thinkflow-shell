@@ -1,0 +1,382 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* FlowMint F3 Control Center — Clean Ubuntu Quick Settings layout + FlowMint red-glass aesthetic */
+
+.menu.fm-cc-shell,
+.menu.fm-cc-shell.menu-top,
+.menu.fm-cc-shell.menu-bottom,
+.fm-cc-box {
+    background-color: transparent;
+    border: none;
+    border-width: 0px;
+    border-radius: 0px;
+    box-shadow: none;
+    padding: 0px;
+    margin: 0px;
+    -arrow-background-color: transparent;
+    -arrow-border-width: 0px;
+    -arrow-base: 0px;
+    -arrow-rise: 0px;
+}
+
+.fm-cc-root {
+    margin: 6px;
+    padding: 14px;
+    spacing: 10px;
+    border-radius: 18px;
+    background-color: rgba(20, 20, 26, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.58);
+    color: #f4f4f7;
+}
+
+/* Top Utility Header */
+.fm-cc-topbar {
+    spacing: 8px;
+    padding-bottom: 2px;
+}
+
+.fm-cc-bat-pill {
+    min-width: 74px;
+    height: 32px;
+    border-radius: 16px;
+    padding: 0px 12px;
+    background-color: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #f4f4f7;
+}
+
+.fm-cc-bat-pill:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.fm-cc-bat-label {
+    font-size: 9pt;
+    font-weight: bold;
+}
+
+.fm-cc-top-actions {
+    spacing: 6px;
+}
+
+.fm-cc-circle-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #f4f4f7;
+}
+
+.fm-cc-circle-btn:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.fm-cc-circle-power:hover {
+    background-color: rgba(226, 35, 26, 0.92);
+    border-color: rgba(255, 255, 255, 0.22);
+}
+
+/* Real-time Sliders */
+.fm-cc-sliders {
+    spacing: 6px;
+    padding: 6px 4px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.fm-cc-slider-row {
+    spacing: 8px;
+    padding: 1px 6px;
+}
+
+.fm-cc-slider-icon-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 14px;
+    background-color: transparent;
+    color: #f4f4f7;
+}
+
+.fm-cc-slider-icon-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.fm-cc-slider {
+    min-width: 210px;
+    height: 20px;
+    -slider-height: 5px;
+    -slider-background-color: rgba(255, 255, 255, 0.18);
+    -slider-border-color: transparent;
+    -slider-active-background-color: #e2231a;
+    -slider-active-border-color: transparent;
+    -slider-border-width: 0px;
+    -slider-handle-radius: 7px;
+    color: #ffffff;
+}
+
+.fm-cc-slider-pct {
+    width: 38px;
+    text-align: right;
+    font-size: 8.5pt;
+    font-weight: bold;
+    color: rgba(244, 244, 247, 0.85);
+}
+
+/* Fixed-size 2x3 Quick Toggle Pills (width & height locked permanently in JS) */
+.fm-cc-grid-row {
+    spacing: 8px;
+}
+
+.fm-cc-pill {
+    border-radius: 22px;
+    padding: 0px 12px;
+    background-color: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #ebebf0;
+}
+
+.fm-cc-pill:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.fm-cc-split-pill {
+    padding: 0px;
+}
+
+.fm-cc-split-main {
+    padding: 0px 6px 0px 12px;
+    border-radius: 22px 0px 0px 22px;
+    background-color: transparent;
+    color: inherit;
+}
+
+.fm-cc-split-arrow {
+    padding: 0px 4px;
+    border-radius: 0px 22px 22px 0px;
+    border-left: 1px solid rgba(255, 255, 255, 0.14);
+    background-color: transparent;
+    color: inherit;
+}
+
+.fm-cc-split-arrow:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.fm-cc-pill-active {
+    background-color: rgba(226, 35, 26, 0.90);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    color: #ffffff;
+}
+
+.fm-cc-pill-active:hover {
+    background-color: rgba(240, 46, 36, 0.95);
+}
+
+.fm-cc-pill-title {
+    font-size: 8.8pt;
+    font-weight: bold;
+}
+
+.fm-cc-pill-sub {
+    font-size: 7.6pt;
+    color: rgba(244, 244, 247, 0.78);
+}
+
+/* Inline Dropdown Drawer (Wi-Fi / Bluetooth) */
+.fm-cc-drawer {
+    border-radius: 14px;
+    padding: 10px 10px 8px 10px;
+    spacing: 5px;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.fm-cc-drawer-scroll {
+    max-height: 175px;
+}
+
+.fm-cc-drawer-list {
+    spacing: 3px;
+}
+
+.fm-cc-lock-icon {
+    color: rgba(244, 244, 247, 0.65);
+}
+
+.fm-cc-drawer-hdr {
+    padding: 0px 4px 4px 4px;
+}
+
+.fm-cc-drawer-title {
+    font-size: 8.6pt;
+    font-weight: bold;
+    color: #f4f4f7;
+}
+
+.fm-cc-drawer-link {
+    font-size: 8pt;
+    padding: 2px 8px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.09);
+    color: #f4f4f7;
+}
+
+.fm-cc-drawer-link:hover {
+    background-color: rgba(226, 35, 26, 0.85);
+}
+
+.fm-cc-drawer-empty {
+    font-size: 8.3pt;
+    color: rgba(244, 244, 247, 0.65);
+    padding: 6px 4px;
+}
+
+.fm-cc-drawer-item {
+    border-radius: 9px;
+    padding: 6px 8px;
+    background-color: transparent;
+    color: #f0f0f5;
+}
+
+.fm-cc-drawer-item:hover {
+    background-color: rgba(255, 255, 255, 0.11);
+}
+
+.fm-cc-drawer-item-active {
+    background-color: rgba(226, 35, 26, 0.26);
+    border: 1px solid rgba(226, 35, 26, 0.55);
+}
+
+.fm-cc-drawer-item-name {
+    font-size: 8.6pt;
+    font-weight: bold;
+}
+
+.fm-cc-drawer-item-meta {
+    font-size: 7.8pt;
+    color: rgba(244, 244, 247, 0.72);
+}
+
+.fm-cc-drawer-footer {
+    margin-top: 4px;
+    padding: 5px 8px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.06);
+    color: rgba(244, 244, 247, 0.85);
+    font-size: 8.2pt;
+}
+
+.fm-cc-drawer-footer:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* Compact Workspace Strip */
+.fm-cc-ws-bar {
+    spacing: 8px;
+    padding-top: 6px;
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.fm-cc-ws-label {
+    font-size: 8.2pt;
+    font-weight: bold;
+    color: rgba(235, 236, 244, 0.72);
+}
+
+.fm-cc-ws-row {
+    spacing: 5px;
+}
+
+.fm-cc-ws-btn {
+    min-width: 22px;
+    border-radius: 11px;
+    padding: 4px 6px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #e4e4ec;
+    font-size: 8.3pt;
+}
+
+.fm-cc-ws-btn:hover {
+    background-color: rgba(255, 255, 255, 0.17);
+}
+
+.fm-cc-ws-active {
+    background-color: #e2231a;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* FlowMint Light Theme Support */
+.fm-cc-root.fm-light {
+    background-color: rgba(248, 248, 252, 0.96);
+    border: 1px solid rgba(20, 20, 28, 0.14);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    color: #18181f;
+}
+
+.fm-cc-root.fm-light .fm-cc-bat-pill,
+.fm-cc-root.fm-light .fm-cc-circle-btn,
+.fm-cc-root.fm-light .fm-cc-pill,
+.fm-cc-root.fm-light .fm-cc-ws-btn,
+.fm-cc-root.fm-light .fm-cc-drawer-link,
+.fm-cc-root.fm-light .fm-cc-drawer-footer {
+    background-color: rgba(20, 20, 28, 0.07);
+    border-color: rgba(20, 20, 28, 0.10);
+    color: #18181f;
+}
+
+.fm-cc-root.fm-light .fm-cc-bat-pill:hover,
+.fm-cc-root.fm-light .fm-cc-circle-btn:hover,
+.fm-cc-root.fm-light .fm-cc-pill:hover,
+.fm-cc-root.fm-light .fm-cc-ws-btn:hover,
+.fm-cc-root.fm-light .fm-cc-drawer-item:hover,
+.fm-cc-root.fm-light .fm-cc-drawer-footer:hover {
+    background-color: rgba(20, 20, 28, 0.13);
+}
+
+.fm-cc-root.fm-light .fm-cc-sliders,
+.fm-cc-root.fm-light .fm-cc-drawer {
+    background-color: rgba(20, 20, 28, 0.045);
+    border-color: rgba(20, 20, 28, 0.09);
+}
+
+.fm-cc-root.fm-light .fm-cc-slider-icon-btn,
+.fm-cc-root.fm-light .fm-cc-slider-pct,
+.fm-cc-root.fm-light .fm-cc-drawer-title,
+.fm-cc-root.fm-light .fm-cc-drawer-item,
+.fm-cc-root.fm-light .fm-cc-ws-label {
+    color: #18181f;
+}
+
+.fm-cc-root.fm-light .fm-cc-slider {
+    -slider-background-color: rgba(20, 20, 28, 0.16);
+    color: #18181f;
+}
+
+.fm-cc-root.fm-light .fm-cc-pill-sub,
+.fm-cc-root.fm-light .fm-cc-drawer-empty,
+.fm-cc-root.fm-light .fm-cc-drawer-item-meta,
+.fm-cc-root.fm-light .fm-cc-lock-icon {
+    color: rgba(24, 24, 31, 0.65);
+}
+
+.fm-cc-root.fm-light .fm-cc-split-arrow {
+    border-left-color: rgba(20, 20, 28, 0.14);
+}
+
+.fm-cc-root.fm-light .fm-cc-pill-active,
+.fm-cc-root.fm-light .fm-cc-ws-active,
+.fm-cc-root.fm-light .fm-cc-circle-power:hover {
+    background-color: #e2231a;
+    border-color: rgba(226, 35, 26, 0.85);
+    color: #ffffff;
+}
+
+.fm-cc-root.fm-light .fm-cc-pill-active .fm-cc-pill-sub {
+    color: rgba(255, 255, 255, 0.86);
+}
+
+.fm-cc-root.fm-light .fm-cc-ws-bar {
+    border-top-color: rgba(20, 20, 28, 0.10);
+}

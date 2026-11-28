@@ -1,0 +1,414 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* FlowMint-Dark — Liquid Glass ThinkPad Red-Black theme for Cinnamon 6.4 (1366x768) */
+
+@import url("/usr/share/themes/Mint-Y-Dark-Red/cinnamon/cinnamon.css");
+
+stage {
+    font-size: 9.5pt;
+    color: #f2f2f5;
+}
+
+/* Top bar — simetris 3 zona, padding luar 14px, jarak kanan 10px, ikon monokrom #E5E5E5 */
+.panel-top {
+    background-color: rgba(11, 11, 12, 0.12);
+    border: none;
+    box-shadow: none;
+    color: #E5E5E5;
+    padding: 0 14px;
+}
+
+.panel-top .panelLeft,
+.panel-top .panelCenter {
+    spacing: 8px;
+}
+
+.panel-top .panelRight {
+    spacing: 10px;
+}
+
+.panel-top .applet-box {
+    padding: 0 4px;
+    color: #E5E5E5;
+}
+
+/* The window-list actor forms the dock capsule, not a second full-width panel. */
+.panel-bottom {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    color: #F2F2F2;
+    padding: 0;
+}
+
+.panel-left,
+.panel-right {
+    background-color: rgba(11, 11, 12, 0.12);
+    border-color: rgba(42, 42, 45, 0.7);
+}
+
+/* Applets & hover states */
+.applet-box {
+    padding: 0 6px;
+    border-radius: 6px;
+    transition-duration: 120ms;
+}
+
+.applet-box:hover,
+.applet-box:checked {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.applet-box.fm-clock-hub,
+.applet-box.fm-clock-hub:hover,
+.applet-box.fm-clock-hub:checked {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    padding: 0 4px;
+}
+
+/* Window list / dock icons — tanpa latar kotak, pancaran merah pada ikon aktif, efek menonjol saat hover */
+.grouped-window-list-item-box,
+.window-list-item-box {
+    background-color: transparent;
+    border: none;
+    border-radius: 10px;
+    box-shadow: none;
+    min-width: 22px;
+    min-height: 18px;
+    margin: 0;
+    padding: 2px 4px;
+    transition-duration: 120ms;
+}
+
+.grouped-window-list-item-box:hover,
+.window-list-item-box:hover {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    padding: 0px 4px 4px 4px;
+    icon-shadow: 0 2px 8px rgba(255, 255, 255, 0.40);
+}
+
+.grouped-window-list-item-box:active,
+.grouped-window-list-item-box:checked,
+.window-list-item-box:active,
+.window-list-item-box:checked {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    icon-shadow: 0 0 6px rgba(226, 35, 26, 0.85);
+}
+
+.grouped-window-list-item-box:focus,
+.window-list-item-box:focus {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    icon-shadow: 0 0 11px rgba(226, 35, 26, 1.0);
+}
+
+.grouped-window-list-item-box:focus:hover,
+.window-list-item-box:focus:hover {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    padding: 0px 4px 4px 4px;
+    icon-shadow: 0 0 12px rgba(226, 35, 26, 1.0);
+}
+
+.grouped-window-list-box {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    border-radius: 0px;
+    box-shadow: none;
+    padding: 0px 4px;
+    margin-bottom: 10px;
+    spacing: 6px;
+}
+
+/* Workspace Switcher pojok kanan: titik bulat bersih tanpa latar belakang maupun oval :shaded */
+.workspace-switcher,
+.workspace-switcher:hover {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    spacing: 0px;
+    padding: 0;
+}
+
+.workspace-button,
+.workspace-button:shaded,
+.workspace-button:hover,
+.workspace-button:shaded:hover {
+    background-color: transparent;
+    background-image: url("workspace-dot-inactive.svg");
+    background-position: 0px 0px;
+    background-repeat: no-repeat;
+    border: none;
+    border-radius: 4px;
+    box-shadow: none;
+    color: transparent;
+    font-size: 0;
+    margin: 0 3px;
+    padding: 0;
+    width: 8px;
+}
+
+.workspace-button StLabel {
+    font-size: 0;
+}
+
+.workspace-button:outlined,
+.workspace-button:outlined:shaded,
+.workspace-button:outlined:hover,
+.workspace-button:outlined:shaded:hover {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    background-image: url("workspace-dot-active.svg");
+}
+
+.flowmint-notification-badge {
+    background-color: #E2231A;
+    border: 1px solid #0B0B0C;
+    border-radius: 999px;
+    color: #FFFFFF;
+    font-size: 8pt;
+    font-weight: bold;
+    min-height: 14px;
+    min-width: 14px;
+}
+
+.grouped-window-list-thumbnail-menu {
+    background-color: rgba(20, 20, 26, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 12px;
+    padding: 6px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+}
+
+.grouped-window-list-thumbnail-menu .item-box {
+    border-radius: 9px;
+    padding: 6px;
+    border: 1px solid transparent;
+}
+
+.grouped-window-list-thumbnail-menu .item-box:outlined,
+.grouped-window-list-thumbnail-menu .item-box:selected {
+    background-color: rgba(255, 255, 255, 0.10);
+    border-color: rgba(226, 35, 26, 0.70);
+}
+
+/* Redesigned Glass Menu — rounded floating card layout */
+.popup-menu-boxpointer,
+.menu {
+    -arrow-border-radius: 16px;
+    -arrow-background-color: rgba(16, 16, 22, 0.84);
+    -arrow-border-width: 1px;
+    -arrow-border-color: rgba(255, 255, 255, 0.14);
+    -arrow-base: 0px;
+    -arrow-rise: 6px;
+    color: #f4f4f7;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+.popup-menu-content {
+    padding: 12px;
+}
+
+.popup-menu-item {
+    border-radius: 8px;
+    padding: 6px 12px;
+    spacing: 10px;
+}
+
+.popup-menu-item:active {
+    background-color: rgba(226, 35, 26, 0.85);
+    color: #ffffff;
+}
+
+.popup-separator-menu-item {
+    background-color: rgba(255, 255, 255, 0.10);
+    height: 1px;
+    margin: 4px 8px;
+}
+
+/* Start Menu internal layout overhaul */
+.menu-favorites-box {
+    margin: 4px 10px 4px 2px;
+    padding: 8px 6px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.menu-favorites-button {
+    padding: 8px;
+    border-radius: 10px;
+    margin: 2px 0;
+    transition-duration: 120ms;
+}
+
+.menu-favorites-button:hover {
+    background-color: rgba(226, 35, 26, 0.28);
+    box-shadow: inset 2px 0 0 0 #E2231A;
+}
+
+.menu-search-box:ltr,
+.menu-search-box-rtl {
+    padding: 0 6px 10px 6px;
+}
+
+#menu-search-entry {
+    border-radius: 999px;
+    padding: 7px 14px;
+    min-width: 240px;
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    caret-color: #E2231A;
+    selection-background-color: #E2231A;
+}
+
+#menu-search-entry:focus,
+#menu-search-entry:hover {
+    background-color: rgba(255, 255, 255, 0.11);
+    border: 1px solid rgba(226, 35, 26, 0.85);
+    box-shadow: 0 0 0 2px rgba(226, 35, 26, 0.22);
+}
+
+.menu-categories-box {
+    padding: 4px 10px 4px 4px;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.menu-applications-outer-box {
+    padding: 4px 4px 4px 10px;
+}
+
+.menu-category-button,
+.menu-category-button-selected,
+.menu-application-button,
+.menu-application-button-selected {
+    border-radius: 9px;
+    padding: 6px 10px;
+    margin: 1px 0;
+    spacing: 8px;
+    transition-duration: 100ms;
+}
+
+.menu-category-button-selected,
+.menu-application-button-selected {
+    background-color: rgba(226, 35, 26, 0.26);
+    border-left: 3px solid #E2231A;
+    color: #ffffff;
+}
+
+.menu-selected-app-box {
+    margin-top: 8px;
+    padding: 8px 12px 4px 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+    text-align: left;
+}
+
+.menu-selected-app-title {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.menu-selected-app-description {
+    color: rgba(244, 244, 247, 0.72);
+    font-size: 8.5pt;
+}
+
+/* Notifications */
+#notification {
+    background-color: rgba(18, 18, 24, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-left: 3px solid #E2231A;
+    border-radius: 12px;
+    color: #f4f4f7;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+/* OSD & Modal dialogs */
+.osd-window,
+.workspace-osd,
+.modal-dialog {
+    background-color: rgba(18, 18, 24, 0.86);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    color: #f4f4f7;
+}
+
+/* Tooltips */
+#Tooltip {
+    background-color: rgba(14, 14, 18, 0.92);
+    border: 1px solid rgba(226, 35, 26, 0.55);
+    border-radius: 7px;
+    color: #ffffff;
+    padding: 4px 8px;
+}
+
+/* Unified FlowMint styling for desktop applets (Calendar, Notifications, Keyboard, Battery, Sliders) */
+.calendar {
+    padding: 4px 8px;
+    spacing-rows: 2px;
+    spacing-columns: 2px;
+}
+
+.calendar-month-label {
+    font-weight: bold;
+    color: #f4f4f7;
+    padding: 4px 0;
+}
+
+.calendar-day-base {
+    border-radius: 8px;
+    padding: 4px 6px;
+    color: #e4e4ec;
+}
+
+.calendar-day-base:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.calendar-today,
+.calendar-today:selected {
+    background-color: #e2231a;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.datemenu-date-label {
+    font-size: 11pt;
+    font-weight: bold;
+    color: #f4f4f7;
+    padding-bottom: 6px;
+}
+
+.popup-slider-menu-item,
+.slider {
+    height: 16px;
+    -slider-height: 4px;
+    -slider-background-color: rgba(255, 255, 255, 0.18);
+    -slider-active-background-color: #e2231a;
+    -slider-border-width: 0px;
+    -slider-handle-radius: 6px;
+    color: #ffffff;
+}
+
+.applet-label {
+    font-weight: bold;
+    font-size: 8.6pt;
+    padding: 0 2px;
+}
